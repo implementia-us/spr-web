@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apply for Work — SPR GROUP LLC</title>
+<meta name="description" content="Apply once with SPR GROUP LLC and get matched with job openings that fit your experience, your city and your availability.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div>Staffing &amp; recruiting for companies nationwide</div>
+    <div><a href="login.html">Supervisor Login</a></div>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="index.html">
+      <span class="logo-mark">SPR<span>.</span></span>
+      <span class="logo-name">SPR GROUP LLC<small>Workforce Staffing</small></span>
+    </a>
+    <nav class="main-nav">
+      <a href="index.html#how">How It Works</a>
+      <a href="index.html#why">Why SPR</a>
+      <a href="index.html#workers">For Workers</a>
+      <a href="index.html#contact">Contact</a>
+      <a class="btn btn-accent" href="apply.html">Apply for Work</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section-mist" style="padding:64px 0 84px">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Worker Application</div>
+      <h2>Apply for work</h2>
+      <p>Fill out this short application once. When a job opens that fits your experience and your area, our team contacts you directly by phone or text message. There is no fee to apply.</p>
+    </div>
+
+    <!-- Front-end only in v1. Wiring to GoHighLevel happens in a later phase (see README.md). -->
+    <form class="form-card" action="#" method="post" onsubmit="return false;">
+      <div class="form-grid">
+        <div class="field">
+          <label for="full_name">Full name *</label>
+          <input type="text" id="full_name" name="full_name" required autocomplete="name" placeholder="Your full name">
+        </div>
+        <div class="field">
+          <label for="phone">Mobile phone *</label>
+          <input type="tel" id="phone" name="phone" required autocomplete="tel" placeholder="(555) 555-5555">
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" placeholder="you@example.com">
+        </div>
+        <div class="field">
+          <label for="city">City where you live *</label>
+          <input type="text" id="city" name="city" required autocomplete="address-level2" placeholder="City">
+        </div>
+        <div class="field">
+          <label for="work_type">Type of work experience *</label>
+          <select id="work_type" name="work_type" required>
+            <option value="">Select one</option>
+            <option>General labor</option>
+            <option>Construction site support</option>
+            <option>Warehouse and material handling</option>
+            <option>Cleaning and site services</option>
+            <option>Other general work</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="availability">Availability *</label>
+          <select id="availability" name="availability" required>
+            <option value="">Select one</option>
+            <option>Available immediately</option>
+            <option>Available within one week</option>
+            <option>Weekends only</option>
+            <option>Currently employed, looking for more work</option>
+          </select>
+        </div>
+        <div class="field full">
+          <label for="experience">Tell us about your experience</label>
+          <textarea id="experience" name="experience" rows="4" placeholder="What kind of work have you done, for how long, and what tools or equipment do you know how to use?"></textarea>
+        </div>
+        <div class="field full">
+          <label class="consent" style="font-family:var(--font-body);font-weight:400">
+            <input type="checkbox" id="sms_consent" name="sms_consent" required>
+            <span>By checking this box, I agree to receive text messages from SPR GROUP LLC about job opportunities, application updates and scheduling at the mobile number provided. Message frequency varies. Message and data rates may apply. Reply STOP to opt out at any time, or HELP for assistance. Consent to receive text messages is not a condition of applying or of employment.</span>
+          </label>
+        </div>
+      </div>
+      <div style="margin-top:26px">
+        <button type="submit" class="btn btn-accent">Submit Application</button>
+      </div>
+      <p class="form-note">Your information is used only to match you with job opportunities and to contact you about them. See our <a href="privacy.html">Privacy Policy</a>.</p>
+    </form>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <span class="logo-mark">SPR<span>.</span></span>
+          <span class="logo-name" style="color:#fff">SPR GROUP LLC<small style="color:#8fa5b3">Workforce Staffing</small></span>
+        </a>
+        <p>SPR GROUP LLC is a staffing and recruiting company. We recruit, screen and deliver laborers and general construction personnel for client companies across the United States and the U.S. Virgin Islands.</p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="index.html#how">How It Works</a>
+        <a href="index.html#why">Why SPR</a>
+        <a href="index.html#workers">For Workers</a>
+        <a href="login.html">Supervisor Login</a>
+      </div>
+      <div>
+        <h4>Workers</h4>
+        <a href="apply.html">Apply for Work</a>
+        <a href="index.html#workers">How Placement Works</a>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 SPR GROUP LLC. All rights reserved.</div>
+      <div>SPR GROUP LLC is a Puerto Rico limited liability company operating in the United States.</div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

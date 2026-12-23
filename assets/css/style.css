@@ -5,17 +5,17 @@
    heavy condensed-feel headings. No rounded toy look, no orange/white default. */
 
 :root{
-  --ink:#0d1b26;          /* deep steel navy */
-  --ink-2:#13293a;
-  --ink-3:#1d3a4f;
+  --ink:#0d2440;          /* deep steel navy */
+  --ink-2:#123058;
+  --ink-3:#1a3a63;
   --paper:#ffffff;
-  --mist:#f2f4f6;         /* light section background */
-  --line:#d7dde2;
+  --mist:#f4f2ed;         /* light section background */
+  --line:#ddd8cc;
   --line-dark:#33505f;
   --text:#22313c;
   --muted:#5b6d79;
-  --accent:#e8a33d;       /* restrained signal amber, used sparingly */
-  --accent-dark:#c77f1a;
+  --accent:#c9a227;       /* restrained signal amber, used sparingly */
+  --accent-dark:#a9871f;
   --radius:3px;
   --font-head:"Archivo",Arial,sans-serif;
   --font-body:"Inter",Arial,sans-serif;

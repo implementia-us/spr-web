@@ -3,201 +3,201 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SPR GROUP LLC — Workforce Staffing &amp; Recruiting</title>
-<meta name="description" content="SPR GROUP LLC recruits, screens and delivers reliable workers for companies across the United States and the U.S. Virgin Islands. Crews when you need them, without the hiring burden.">
+<title>SPR Group — Construction Workforce, Ready When You Are</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0d2440; --navy2:#123058; --paper:#f4f2ed; --white:#ffffff;
+    --ink:#17222e; --muted:#5a6a78; --gold:#c9a227; --line:#ddd8cc;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Inter',sans-serif;background:var(--paper);color:var(--ink)}
+  h1,h2,h3,.cond{font-family:'Archivo',sans-serif;text-transform:uppercase;letter-spacing:.01em}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+  /* top bar */
+  .topbar{background:var(--navy);color:#fff}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+  .logo{display:flex;align-items:center;gap:14px}
+  .logo-mark{width:44px;height:44px;background:var(--gold);color:var(--navy);font-family:'Archivo';font-weight:900;font-size:15px;display:flex;align-items:center;justify-content:center;letter-spacing:.05em}
+  .logo-name{font-family:'Archivo';font-weight:800;font-size:21px;letter-spacing:.14em}
+  .logo-name small{display:block;font-size:9.5px;font-weight:600;letter-spacing:.3em;color:#b9c7d8}
+  nav a{color:#dfe7f0;text-decoration:none;font-size:13.5px;font-weight:500;margin-left:30px}
+  nav a.cta{background:var(--gold);color:var(--navy);padding:10px 18px;font-weight:700}
+  /* hero */
+  .hero{background:var(--white);border-bottom:1px solid var(--line)}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:0;padding:0;max-width:1180px}
+  .hero-text{padding:64px 48px 64px 28px}
+  .kicker{color:var(--gold);font-weight:700;font-size:12.5px;letter-spacing:.28em;text-transform:uppercase;margin-bottom:20px}
+  .hero h1{font-size:52px;line-height:1.02;font-weight:900;color:var(--navy)}
+  .hero h1 span{color:var(--gold)}
+  .hero p{margin:24px 0 32px;font-size:17.5px;line-height:1.6;color:var(--muted);max-width:480px}
+  .btns a{display:inline-block;text-decoration:none;font-weight:700;font-size:14.5px;padding:15px 28px;margin-right:12px}
+  .btn-gold{background:var(--gold);color:var(--navy)}
+  .btn-line{border:2px solid var(--navy);color:var(--navy)}
+  .hero-photo{background:url('assets/img/hero-site.jpg') center/cover;min-height:480px}
+  /* stats strip */
+  .strip{background:var(--navy);color:#fff}
+  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-top:30px;padding-bottom:30px}
+  .stat b{font-family:'Archivo';font-size:30px;font-weight:800;display:block}
+  .stat span{font-size:12.5px;color:#b9c7d8;letter-spacing:.08em;text-transform:uppercase}
+  /* sections */
+  section{padding:76px 0}
+  .sec-head{max-width:640px;margin-bottom:44px}
+  .sec-head h2{font-size:36px;font-weight:800;color:var(--navy);line-height:1.12}
+  .sec-head p{margin-top:14px;color:var(--muted);font-size:16.5px;line-height:1.6}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+  .step{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--gold);padding:28px 24px}
+  .step .n{font-family:'Archivo';font-weight:900;font-size:15px;color:var(--gold);letter-spacing:.2em}
+  .step h3{font-size:17px;margin:14px 0 10px;color:var(--navy)}
+  .step p{font-size:14.5px;line-height:1.6;color:var(--muted)}
+  /* companies */
+  .companies{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .check{list-style:none}
+  .check li{padding:15px 0 15px 34px;position:relative;border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.55}
+  .check li:before{content:"";position:absolute;left:2px;top:21px;width:14px;height:8px;border-left:3px solid var(--gold);border-bottom:3px solid var(--gold);transform:rotate(-45deg)}
+  .check li b{color:var(--navy)}
+  .model-box{background:var(--navy);color:#e8eef5;padding:34px 32px}
+  .model-box h3{color:#fff;font-size:19px;margin-bottom:14px}
+  .model-box p{font-size:15px;line-height:1.65;color:#c3d0de}
+  .model-box p b{color:var(--gold)}
+  /* workers */
+  .workers .cols{align-items:center}
+  .workers-photo{background:url('assets/img/crew.jpg') center/cover;min-height:420px}
+  .workers .btns{margin-top:28px}
+  /* zones */
+  .zones{background:var(--navy);color:#fff}
+  .zones h2{color:#fff}
+  .zones .sec-head p{color:#b9c7d8}
+  .zone-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .zone{border:1px solid #2a4a75;padding:28px 26px}
+  .zone h3{font-size:18px;color:var(--gold);margin-bottom:10px}
+  .zone p{font-size:14.5px;line-height:1.6;color:#c3d0de}
+  /* footer */
+  footer{background:#081a30;color:#8fa5bb;padding:44px 0;font-size:13.5px}
+  footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+  footer b{color:#fff;font-family:'Archivo';letter-spacing:.12em}
+</style>
 </head>
 <body>
 
 <div class="topbar">
   <div class="wrap">
-    <div>Staffing &amp; recruiting for companies nationwide</div>
-    <div><a href="login.html">Supervisor Login</a></div>
-  </div>
-</div>
-
-<header class="site-header">
-  <div class="wrap">
-    <a class="logo" href="index.html">
-      <span class="logo-mark">SPR<span>.</span></span>
-      <span class="logo-name">SPR GROUP LLC<small>Workforce Staffing</small></span>
-    </a>
-    <nav class="main-nav">
-      <a href="#how">How It Works</a>
-      <a href="#why">Why SPR</a>
+    <div class="logo">
+      <div class="logo-mark">SPR</div>
+      <div class="logo-name">SPR GROUP<small>WORKFORCE SOLUTIONS</small></div>
+    </div>
+    <nav>
+      <a href="#how">How it works</a>
+      <a href="#companies">For Companies</a>
       <a href="#workers">For Workers</a>
-      <a href="#contact">Contact</a>
-      <a class="btn btn-accent" href="apply.html">Apply for Work</a>
+      <a href="#zones">Zones</a>
+      <a class="cta" href="apply.html">Apply for Work</a>
     </nav>
   </div>
-</header>
+</div>
 
-<!-- HERO: split, clean, no floating cards (ScrewFast HeroSection composition) -->
 <div class="hero">
   <div class="wrap">
-    <div class="hero-copy">
-      <div class="kicker">Workforce Staffing &amp; Recruiting</div>
-      <h1>The workers you need, screened and ready to start.</h1>
-      <p class="lead">SPR GROUP LLC finds, screens and delivers dependable laborers and general construction personnel for companies across the United States and the U.S. Virgin Islands. You tell us how many people you need and when. We handle the recruiting, the screening and the follow-up.</p>
-      <div class="hero-actions">
-        <a class="btn btn-accent" href="#contact">Request Workers</a>
-        <a class="btn btn-outline-light" href="apply.html">I Am Looking for Work</a>
-      </div>
-      <div class="hero-stats">
-        <div><strong>24/7</strong><span>Intake &amp; response</span></div>
-        <div><strong>4</strong><span>Languages on our team</span></div>
-        <div><strong>1</strong><span>Call to start an order</span></div>
+    <div class="hero-text">
+      <div class="kicker">Construction Staffing · Florida</div>
+      <h1>Crews that show up.<br><span>Ready to work.</span></h1>
+      <p>SPR Group connects construction companies with screened, reliable workers. You tell us how many people you need and when. We deliver candidates who are ready to start, and your company hires them directly.</p>
+      <div class="btns">
+        <a class="btn-gold" href="#companies">Request Workers</a>
+        <a class="btn-line" href="#workers">Find Work</a>
       </div>
     </div>
-    <div class="hero-photo" role="img" aria-label="Tower cranes over a large job site at dawn" style="background-image:url('assets/img/hero-site.jpg')"></div>
+    <div class="hero-photo"></div>
   </div>
 </div>
 
-<!-- HOW IT WORKS FOR EMPLOYERS -->
+<div class="strip">
+  <div class="wrap">
+    <div class="stat"><b>24-48 h</b><span>Typical delivery</span></div>
+    <div class="stat"><b>3</b><span>Zones in Florida</span></div>
+    <div class="stat"><b>4</b><span>Languages on the line</span></div>
+    <div class="stat"><b>6:50 AM</b><span>Photo check-in daily</span></div>
+  </div>
+</div>
+
 <section id="how">
   <div class="wrap">
     <div class="sec-head">
-      <div class="kicker">For Employers</div>
       <h2>How it works</h2>
-      <p>A simple order process built for companies that cannot afford to lose a day waiting on headcount. No job boards to manage, no interviews to schedule: you hire directly, with no staffing markup and no conversion fee.</p>
+      <p>Four steps between your order and a crew on your site. No paperwork marathons, no chasing people on the phone.</p>
     </div>
     <div class="steps">
-      <div class="step">
-        <div class="num">STEP 01</div>
-        <h3>Tell us the order</h3>
-        <p>How many workers, what kind of general work, where the job is and when they need to show up. One call or one message is enough to open the order.</p>
-      </div>
-      <div class="step">
-        <div class="num">STEP 02</div>
-        <h3>We recruit and screen</h3>
-        <p>We work our candidate base and our recruiting channels, interview every candidate and check experience, tools, transportation and availability before anyone is presented.</p>
-      </div>
-      <div class="step">
-        <div class="num">STEP 03</div>
-        <h3>You approve the crew</h3>
-        <p>Your supervisor gets the short list with each worker's profile and confirms who starts. Nobody is sent to your site without your approval.</p>
-      </div>
-      <div class="step">
-        <div class="num">STEP 04</div>
-        <h3>They show up, we follow up</h3>
-        <p>Workers receive their instructions and confirm attendance before start time. If someone does not show, we work the backup list so your day is not lost.</p>
-      </div>
+      <div class="step"><div class="n">01</div><h3>You place the order</h3><p>Trade, headcount, site and start date. Your supervisor can order by phone or message, in minutes.</p></div>
+      <div class="step"><div class="n">02</div><h3>We screen the people</h3><p>Every candidate is interviewed, filtered by trade and experience, and checked for work documents.</p></div>
+      <div class="step"><div class="n">03</div><h3>You approve the crew</h3><p>You get the shortlist with the key data and confirm who starts. Nobody is sent without your approval.</p></div>
+      <div class="step"><div class="n">04</div><h3>They show up, verified</h3><p>Daily photo check-in from the site with time and location. If someone does not show, the waitlist covers the spot.</p></div>
     </div>
   </div>
 </section>
 
-<!-- WHY SPR -->
-<section id="why" class="section-dark">
+<section class="companies" id="companies">
   <div class="wrap">
     <div class="sec-head">
-      <div class="kicker">Why SPR</div>
       <h2>Built for companies that run on crews</h2>
-      <p>SPR is not a temp agency. We do not employ your crew or run your payroll. We deliver screened candidates and your company hires them directly. SPR was built around one job: keeping your projects staffed.</p>
     </div>
-    <div class="features">
-      <div class="feature">
-        <div class="fbar"></div>
-        <h3>Speed when it is urgent</h3>
-        <p>Most orders are urgent. Our recruiting runs around the clock and our candidate base is organized by zone and availability, so we can move the same day in many cases.</p>
-      </div>
-      <div class="feature">
-        <div class="fbar"></div>
-        <h3>Screened, not just sent</h3>
-        <p>Every worker is interviewed and profiled before placement: experience, reliability record, transportation and the information your company needs to hire are checked up front.</p>
-      </div>
-      <div class="feature">
-        <div class="fbar"></div>
-        <h3>Attendance follow-up</h3>
-        <p>We confirm attendance with workers before each shift and keep a waitlist above every confirmed crew, so a no-show becomes a replacement, not a lost day.</p>
-      </div>
-      <div class="feature">
-        <div class="fbar"></div>
-        <h3>One point of contact</h3>
-        <p>Your supervisor talks to one dedicated contact who knows the order, the site and the crew. No call centers, no repeating the story to a new person every time.</p>
-      </div>
-      <div class="feature">
-        <div class="fbar"></div>
-        <h3>Multilingual recruiting</h3>
-        <p>Our team recruits and interviews in English, Spanish, Portuguese and Creole, which opens a much wider and more reliable worker pool for your projects.</p>
-      </div>
-      <div class="feature">
-        <div class="fbar"></div>
-        <h3>Nationwide coverage</h3>
-        <p>One staffing partner for projects across the United States and the U.S. Virgin Islands, with the same process, the same standard and the same accountability everywhere.</p>
+    <div class="cols">
+      <ul class="check">
+        <li><b>One order, one call.</b> Your supervisor asks, we handle the search, the calls and the filtering.</li>
+        <li><b>Your own roster, growing.</b> Every worker we place is recorded in your panel, ready to be called back.</li>
+        <li><b>No-shows covered.</b> A live waitlist per zone backs every order, so a missing worker does not stop your site.</li>
+        <li><b>Full visibility.</b> Orders, candidates, attendance and hours approved, in your dashboard, in real time.</li>
+      </ul>
+      <div class="model-box">
+        <h3>How the model works</h3>
+        <p>SPR Group is <b>not a temp agency</b>. We do not employ your crew and we do not run your payroll. We recruit, screen and deliver the people. <b>Your company hires them directly</b> and pays them as your own team. SPR charges a simple subscription for the system and the service.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- FOR WORKERS -->
-<section id="workers">
+<section class="workers" id="workers">
   <div class="wrap">
-    <div class="split">
-      <div class="split-photo" role="img" aria-label="Crew carrying lumber together on a job site" style="background-image:url('assets/img/crew.jpg')"></div>
+    <div class="cols">
+      <div class="workers-photo"></div>
       <div>
-        <div class="kicker">For Workers</div>
-        <h2>Looking for steady work? Join the SPR roster.</h2>
-        <p>Companies hire through SPR every week. Apply once and we match you with openings that fit your experience, your city and your availability. When a job opens near you, we contact you directly.</p>
-        <ul class="checklist">
-          <li>One application, many employers</li>
-          <li>We call you when work opens in your area</li>
-          <li>Clear instructions before every job start</li>
-          <li>Attendance record that builds your reputation</li>
+        <div class="sec-head" style="margin-bottom:18px">
+          <h2>Looking for steady work</h2>
+          <p>Apply once and stay in the roster. When a site near you needs people, we call you first. Applying is free for workers, always.</p>
+        </div>
+        <ul class="check">
+          <li><b>Real jobs, real companies.</b> You are hired directly by the construction company.</li>
+          <li><b>We speak your language.</b> English, Spanish, Portuguese and Haitian Creole.</li>
+          <li><b>Your record works for you.</b> Good attendance puts you first in line for the next job.</li>
         </ul>
-        <a class="btn btn-solid" href="apply.html">Apply Now</a>
+        <div class="btns">
+          <a class="btn-gold" href="apply.html">Apply Now</a>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CONTACT / CTA -->
-<section id="contact" class="cta-band" style="padding:72px 0">
+<section class="zones" id="zones">
   <div class="wrap">
-    <div>
-      <h2>Need workers on site this week?</h2>
-      <p>Tell us the headcount and the start date. We will come back with a plan and a timeline.</p>
+    <div class="sec-head">
+      <h2>Where we operate</h2>
+      <p>Three zones across Florida, each with its own supervisor and its own roster of workers.</p>
     </div>
-    <div class="cta-actions">
-      <a class="btn btn-accent" href="apply.html">Apply for Work</a>
-      <a class="btn btn-light" href="mailto:info@sprjobs.com">Email the Office</a>
+    <div class="zone-grid">
+      <div class="zone"><h3>Tampa — Orlando</h3><p>Pilot zone, live now. Crews for residential and commercial sites across the corridor.</p></div>
+      <div class="zone"><h3>Naples — Fort Myers</h3><p>Southwest coast zone, opening next. Roster building already under way.</p></div>
+      <div class="zone"><h3>Miami — Palm Bay</h3><p>Atlantic corridor zone, in preparation. Companies can register interest today.</p></div>
     </div>
   </div>
 </section>
 
-<footer class="site-footer">
+<footer>
   <div class="wrap">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a class="logo" href="index.html">
-          <span class="logo-mark">SPR<span>.</span></span>
-          <span class="logo-name" style="color:#fff">SPR GROUP LLC<small style="color:#8fa5b3">Workforce Staffing</small></span>
-        </a>
-        <p>SPR GROUP LLC is a staffing and recruiting company. We recruit, screen and deliver laborers and general construction personnel for client companies across the United States and the U.S. Virgin Islands.</p>
-      </div>
-      <div>
-        <h4>Company</h4>
-        <a href="#how">How It Works</a>
-        <a href="#why">Why SPR</a>
-        <a href="#workers">For Workers</a>
-        <a href="login.html">Supervisor Login</a>
-      </div>
-      <div>
-        <h4>Workers</h4>
-        <a href="apply.html">Apply for Work</a>
-        <a href="#workers">How Placement Works</a>
-      </div>
-      <div>
-        <h4>Legal</h4>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms &amp; Conditions</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div>© 2026 SPR GROUP LLC. All rights reserved.</div>
-      <div>SPR GROUP LLC is a Puerto Rico limited liability company operating in the United States.</div>
-    </div>
+    <div><b>SPR GROUP</b><br>SPR Group LLC · San Juan, Puerto Rico<br>info@sprjobs.com</div>
+    <div><a href="privacy.html" style="color:#8fa5bb">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html" style="color:#8fa5bb">Terms of Service</a> &nbsp;·&nbsp; <a href="login.html" style="color:#8fa5bb">Client Login</a></div>
+    <div>© 2026 SPR Group LLC. All rights reserved.</div>
   </div>
 </footer>
 

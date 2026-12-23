@@ -35,7 +35,11 @@
   .btns a{display:inline-block;text-decoration:none;font-weight:700;font-size:14.5px;padding:15px 28px;margin-right:12px}
   .btn-gold{background:var(--gold);color:var(--navy)}
   .btn-line{border:2px solid var(--navy);color:var(--navy)}
-  .hero-photo{background:url('assets/img/hero-site.jpg') center/cover;min-height:480px}
+  .hero-photo{min-height:480px;position:relative;overflow:hidden;background:#0d2440}
+  .hero-photo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .companies-video{margin-top:44px}
+  .companies-video video{width:100%;display:block;aspect-ratio:16/7;object-fit:cover}
+  .companies-video p{color:#8fa5bb;font-size:15px;margin-top:12px}
   /* stats strip */
   .strip{background:var(--navy);color:#fff}
   .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-top:30px;padding-bottom:30px}
@@ -64,7 +68,8 @@
   .model-box p b{color:var(--gold)}
   /* workers */
   .workers .cols{align-items:center}
-  .workers-photo{background:url('assets/img/crew.jpg') center/cover;min-height:420px}
+  .workers-photo{min-height:420px;position:relative;overflow:hidden;background:#0d2440}
+  .workers-photo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
   .workers .btns{margin-top:28px}
   /* zones */
   .zones{background:var(--navy);color:#fff}
@@ -109,7 +114,7 @@
         <a class="btn-line" href="#workers">Find Work</a>
       </div>
     </div>
-    <div class="hero-photo"></div>
+    <div class="hero-photo"><video autoplay muted loop playsinline poster="assets/img/poster-cranes.jpg" aria-label="Construction site at dawn with tower cranes"><source src="assets/video/spr-cranes-web.mp4" type="video/mp4"></video></div>
   </div>
 </div>
 
@@ -154,13 +159,17 @@
         <p>SPR Group is <b>not a temp agency</b>. We do not employ your crew and we do not run your payroll. We recruit, screen and deliver the people. <b>Your company hires them directly</b> and pays them as your own team. SPR charges a simple subscription for the system and the service.</p>
       </div>
     </div>
+    <div class="companies-video">
+      <video autoplay muted loop playsinline poster="assets/img/poster-cleaning.jpg" aria-label="Commercial cleaning team entering an office building"><source src="assets/video/spr-cleaning-web.mp4" type="video/mp4"></video>
+      <p>More than construction: the same system staffs cleaning crews for offices and facilities, and the other crews your operation runs on.</p>
+    </div>
   </div>
 </section>
 
 <section class="workers" id="workers">
   <div class="wrap">
     <div class="cols">
-      <div class="workers-photo"></div>
+      <div class="workers-photo"><video autoplay muted loop playsinline poster="assets/img/poster-crew.jpg" aria-label="Construction crew walking at sunrise"><source src="assets/video/spr-crew-web.mp4" type="video/mp4"></video></div>
       <div>
         <div class="sec-head" style="margin-bottom:18px">
           <h2>Looking for steady work</h2>

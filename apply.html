@@ -43,7 +43,7 @@
     </div>
 
     <!-- Front-end only in v1. Wiring to GoHighLevel happens in a later phase (see README.md). -->
-    <form class="form-card" action="#" method="post" onsubmit="return false;">
+    <form class="form-card" id="applyForm" action="#" method="post">
       <div class="form-grid">
         <div class="field">
           <label for="full_name">Full name *</label>
@@ -97,7 +97,34 @@
         <button type="submit" class="btn btn-accent">Submit Application</button>
       </div>
       <p class="form-note">Your information is used only to match you with job opportunities and to contact you about them. See our <a href="privacy.html">Privacy Policy</a>.</p>
+      <p class="form-note" id="applyResult" style="display:none;font-weight:600"></p>
     </form>
+    <script>
+      document.getElementById('applyForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var f = e.target;
+        var params = new URLSearchParams({
+          full_name: f.full_name.value.trim(),
+          phone: f.phone.value.trim(),
+          city: f.city.value.trim(),
+          work_type: f.work_type.value,
+          availability: f.availability.value,
+          sms_consent: f.sms_consent.checked ? 'true' : 'false'
+        });
+        var url = 'https://services.leadconnectorhq.com/hooks/dFcpufzKtrhTEfCb8hbV/webhook-trigger/7a497716-4ca0-4fe6-9040-f3bd5c8fa869?' + params.toString();
+        var result = document.getElementById('applyResult');
+        fetch(url, { method: 'GET', mode: 'no-cors' }).then(function () {
+          f.reset();
+          result.style.display = 'block';
+          result.style.color = '#1d6b3c';
+          result.textContent = 'Application received. We will contact you when a job near you opens up.';
+        }).catch(function () {
+          result.style.display = 'block';
+          result.style.color = '#a12622';
+          result.textContent = 'Something went wrong sending your application. Please try again or write to info@sprjobs.com.';
+        });
+      });
+    </script>
   </div>
 </section>
 

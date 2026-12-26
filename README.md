@@ -11,6 +11,8 @@ Web estática. Se publica con GitHub Pages desde `main`: lo que entra a `main` s
 | `apply.html` | Redirige al registro para no romper enlaces y anuncios viejos |
 | `login.html` | Ingreso de supervisores, todavía sin funcionar. Usa `assets/css/style.css` |
 
+Al cambiar `en.js` o `config.js`, cambia también el `?v=` con que los llama `index.html`. Así nadie ve textos viejos guardados en su navegador.
+
 Enlaces directos: `#empresas`, `#trabajadores`, `#companies`, `#workers`.
 
 Reglas de los textos: SPR recluta, filtra y arma el equipo. La empresa acepta la propuesta, paga lo acordado con SPR y dirige al equipo y su seguridad. No se dice que SPR sea quien factura o paga: eso va en la propuesta. No se nombran oficios puntuales, no se usan signos de apertura ni guiones largos.

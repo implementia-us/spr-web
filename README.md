@@ -15,7 +15,11 @@ Enlaces directos: `#empresas`, `#trabajadores`, `#companies`, `#workers`.
 
 Reglas de los textos: SPR recluta, filtra y arma el equipo. La empresa acepta la propuesta, paga según la propuesta y dirige al equipo y su seguridad. No se dice que SPR sea quien factura o paga: eso va en la propuesta. No se nombran oficios puntuales, no se usan signos de apertura ni guiones largos.
 
-Llamada de Rebeca y WhatsApp: se sacaron del registro hasta que existan en GoHighLevel. La versión con las tres opciones está en el commit `5af3592`.
+Rebeca en el registro: se enciende en `assets/config.js` con `rebeca: ['llamada']` o `['llamada', 'whatsapp']`. Con `[]` está apagada y la web dice "te contactamos". Antes de encenderla, el flujo en GoHighLevel tiene que estar conectado y probado. Encendida, `channel` llega como `llamada`, `whatsapp` o `persona` (apagada, siempre `persona`), y se suma `contact_consent_text` con el permiso exacto que la persona leyó. Llamar o escribir solo si `contact_consent` es `true`, por el canal elegido.
+
+Pagos de empresas: Stripe, transferencia o cheque, según la propuesta. No se publica anticipo ni a nombre de quién se paga.
+
+Legales: `privacy.html` y `terms.html` tienen copia dentro de `index.html` (`#privacidad` y `#terminos`); si cambia uno, cambia el otro. Actualizados el 26-dic-2026. Los anteriores están en el commit `63e6228`: `git checkout 63e6228 -- privacy.html terms.html` los recupera, y falta pasar esos textos a `index.html`.
 
 Zona de operación: Florida y Saint Thomas. Se escribe "Saint Thomas, Islas Vírgenes de EE. UU." en español y "St. Thomas, U.S. Virgin Islands" en inglés.
 

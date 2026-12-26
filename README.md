@@ -13,6 +13,6 @@ Web estática. Se publica con GitHub Pages desde `main`: lo que entra a `main` s
 
 Enlaces directos: `#empresas`, `#trabajadores`, `#companies`, `#workers`.
 
-Reglas de los textos: SPR conecta y la empresa contrata. No se nombran oficios puntuales, no se usan signos de apertura ni guiones largos.
+Reglas de los textos: SPR recluta, filtra, arma el equipo y les paga a los trabajadores. La empresa acepta la propuesta, le paga a SPR y dirige al equipo y su seguridad. No se nombran oficios puntuales, no se usan signos de apertura ni guiones largos.
 
 Llamada de Rebeca y WhatsApp: se sacaron del registro hasta que existan en GoHighLevel. La versión con las tres opciones está en el commit `5af3592`.

@@ -1,236 +1,345 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SPR Jobs · Construction Workforce, Ready When You Are</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SPR Labor Jobs</title>
+<meta property="og:title" content="SPR Labor Jobs"><meta property="og:description" content="Empresas y trabajadores, en un solo lugar. Companies and workers, in one place."><meta property="og:image" content="https://sprjobs.com/assets/og.png"><meta property="og:url" content="https://sprjobs.com/"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141312"><link rel="canonical" href="https://sprjobs.com/">
+<meta name="description" content="Buscas trabajadores para tu obra o quieres postularte? SPR Labor Jobs conecta empresas con personal filtrado. La empresa contrata directo.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <style>
-  :root{
-    --navy:#0d2440; --navy2:#123058; --paper:#f4f2ed; --white:#ffffff;
-    --ink:#17222e; --muted:#5a6a78; --gold:#c9a227; --line:#ddd8cc;
-  }
-  *{margin:0;padding:0;box-sizing:border-box}
-  body{font-family:'Inter',sans-serif;background:var(--paper);color:var(--ink)}
-  h1,h2,h3,.cond{font-family:'Archivo',sans-serif;text-transform:uppercase;letter-spacing:.01em}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 28px}
-  /* top bar */
-  .topbar{background:var(--navy);color:#fff}
-  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
-  .logo{display:flex;align-items:center;gap:14px}
-  .logo-mark{width:44px;height:44px;background:var(--gold);color:var(--navy);font-family:'Archivo';font-weight:900;font-size:15px;display:flex;align-items:center;justify-content:center;letter-spacing:.05em}
-  .logo-name{font-family:'Archivo';font-weight:800;font-size:21px;letter-spacing:.14em}
-  .logo-name small{display:block;font-size:9.5px;font-weight:600;letter-spacing:.3em;color:#b9c7d8}
-  nav a{color:#dfe7f0;text-decoration:none;font-size:13.5px;font-weight:500;margin-left:30px}
-  nav a.cta{background:var(--gold);color:var(--navy);padding:10px 18px;font-weight:700}
-  /* hero */
-  .hero{background:var(--white);border-bottom:1px solid var(--line)}
-  .hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:0;padding:0;max-width:1180px}
-  .hero-text{padding:64px 48px 64px 28px}
-  .kicker{color:var(--gold);font-weight:700;font-size:12.5px;letter-spacing:.28em;text-transform:uppercase;margin-bottom:20px}
-  .hero h1{font-size:52px;line-height:1.02;font-weight:900;color:var(--navy)}
-  .hero h1 span{color:var(--gold)}
-  .hero p{margin:24px 0 32px;font-size:17.5px;line-height:1.6;color:var(--muted);max-width:480px}
-  .btns a{display:inline-block;text-decoration:none;font-weight:700;font-size:14.5px;padding:15px 28px;margin-right:12px}
-  .btn-gold{background:var(--gold);color:var(--navy)}
-  .btn-line{border:2px solid var(--navy);color:var(--navy)}
-  .hero-photo{min-height:480px;position:relative;overflow:hidden;background:#0d2440}
-  .hero-photo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-  .companies-video{margin-top:44px}
-  .companies-video video{width:100%;display:block;aspect-ratio:16/7;object-fit:cover}
-  .companies-video p{color:#8fa5bb;font-size:15px;margin-top:12px}
-  /* stats strip */
-  .strip{background:var(--navy);color:#fff}
-  .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);padding-top:30px;padding-bottom:30px}
-  .stat b{font-family:'Archivo';font-size:30px;font-weight:800;display:block}
-  .stat span{font-size:12.5px;color:#b9c7d8;letter-spacing:.08em;text-transform:uppercase}
-  /* sections */
-  section{padding:76px 0}
-  .sec-head{max-width:640px;margin-bottom:44px}
-  .sec-head h2{font-size:36px;font-weight:800;color:var(--navy);line-height:1.12}
-  .sec-head p{margin-top:14px;color:var(--muted);font-size:16.5px;line-height:1.6}
-  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-  .step{background:var(--white);border:1px solid var(--line);border-top:4px solid var(--gold);padding:28px 24px}
-  .step .n{font-family:'Archivo';font-weight:900;font-size:15px;color:var(--gold);letter-spacing:.2em}
-  .step h3{font-size:17px;margin:14px 0 10px;color:var(--navy)}
-  .step p{font-size:14.5px;line-height:1.6;color:var(--muted)}
-  /* companies */
-  .companies{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-  .cols{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-  .check{list-style:none}
-  .check li{padding:15px 0 15px 34px;position:relative;border-bottom:1px solid var(--line);font-size:15.5px;line-height:1.55}
-  .check li:before{content:"";position:absolute;left:2px;top:21px;width:14px;height:8px;border-left:3px solid var(--gold);border-bottom:3px solid var(--gold);transform:rotate(-45deg)}
-  .check li b{color:var(--navy)}
-  .model-box{background:var(--navy);color:#e8eef5;padding:34px 32px}
-  .model-box h3{color:#fff;font-size:19px;margin-bottom:14px}
-  .model-box p{font-size:15px;line-height:1.65;color:#c3d0de}
-  .model-box p b{color:var(--gold)}
-  /* workers */
-  .workers .cols{align-items:center}
-  .workers-photo{min-height:420px;position:relative;overflow:hidden;background:#0d2440}
-  .workers-photo video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-  .workers .btns{margin-top:28px}
-  /* zones */
-  .zones{background:var(--navy);color:#fff}
-  .zones h2{color:#fff}
-  .zones .sec-head p{color:#b9c7d8}
-  .zone-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .zone{border:1px solid #2a4a75;padding:28px 26px}
-  .zone h3{font-size:18px;color:var(--gold);margin-bottom:10px}
-  .zone p{font-size:14.5px;line-height:1.6;color:#c3d0de}
-  /* footer */
-  footer{background:#081a30;color:#8fa5bb;padding:44px 0;font-size:13.5px}
-  footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
-  footer b{color:#fff;font-family:'Archivo';letter-spacing:.12em}
-  @media (max-width:860px){
-    .wrap{padding:0 18px}
-    .topbar .wrap{height:auto;padding-top:14px;padding-bottom:14px;flex-wrap:wrap;gap:12px}
-    nav{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
-    nav a{margin-left:0;font-size:13px}
-    nav a.cta{padding:8px 14px}
-    .hero .wrap{grid-template-columns:1fr}
-    .hero-text{padding:40px 18px 34px}
-    .hero h1{font-size:35px}
-    .hero p{font-size:16px}
-    .hero-photo{min-height:250px}
-    .btns a{display:block;text-align:center;margin:0 0 12px}
-    .strip .wrap{grid-template-columns:1fr 1fr;gap:22px 12px}
-    section{padding:52px 0}
-    .sec-head h2{font-size:27px}
-    .steps{grid-template-columns:1fr}
-    .cols{grid-template-columns:1fr;gap:34px}
-    .workers-photo{min-height:250px}
-    .companies-video video{aspect-ratio:16/9}
-    .zone-grid{grid-template-columns:1fr}
-    footer .wrap{flex-direction:column;gap:16px}
-  }
+@font-face{font-family:Archivo;src:url(assets/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light;--negro:#141312;--carbon:#26231F;--grafito:#3B3732;--naranja:#FF6400;--claro:#F1F0EE;--gris:#57514A;--linea:#8E8881;--cut:clamp(26px,4vw,56px)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{margin:0;font:400 17px/1.55 Archivo,Arial,sans-serif;color:var(--negro);background:#fff;overflow-x:clip}
+h1,h2,h3{font-stretch:125%;font-weight:800;line-height:1.07;margin:0;text-wrap:balance}h1{font-size:clamp(32px,4.2vw,52px)}h2{font-size:clamp(27px,3.2vw,40px)}h3{font-size:20px;line-height:1.2}
+p{margin:0}ul,ol,dl,dd{list-style:none;margin:0;padding:0}a{color:inherit}img,svg{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 28px}section{padding:84px 0}
+:focus-visible{outline:3px solid var(--naranja);outline-offset:3px}[hidden]{display:none!important}
+.btn{display:inline-block;border:0;border-radius:0;background:var(--naranja);color:var(--negro);font:800 18px/1.1 Archivo,Arial,sans-serif;font-stretch:112%;padding:18px 26px;min-height:56px;text-decoration:none;cursor:pointer;text-align:center}
+.btn:hover{background:#FF8533}.btn.k{background:var(--negro);color:#fff}.btn.k:hover{background:var(--grafito)}.btn.o{background:none;box-shadow:inset 0 0 0 2px currentColor;color:inherit}
+.lead{font-size:20px;color:var(--gris);max-width:34em;margin-top:16px}.dark{background:var(--negro);color:#fff}.dark .lead{color:#D8D4CE}.soft{background:var(--claro)}
+@media(max-width:720px){section{padding:58px 0}.wrap{padding:0 20px}.lead{font-size:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+.top{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid #dcd9d4}.top .wrap{display:flex;align-items:center;gap:26px;height:76px}
+.top img{height:78px;margin-left:-4px}.top nav{margin-left:auto;display:flex;gap:26px}.top nav a{text-decoration:none;font-weight:700;font-size:16px;padding:12px 0;border-bottom:4px solid transparent}
+.top nav a:hover,.top nav a[aria-current]{border-color:var(--naranja)}
+@media(max-width:720px){.top .wrap{height:64px;gap:12px}.top img{height:64px}.top nav{gap:16px}.top nav a{font-size:15px}.top nav .tel{display:none}}
+#lang{font:700 16px/1 Archivo,Arial,sans-serif;color:var(--negro);background:none;border:2px solid var(--negro);border-radius:0;min-height:44px;min-width:44px;padding:0 14px;cursor:pointer;align-self:center}#lang:hover{background:var(--negro);color:#fff}
+@media(max-width:720px){.top nav{gap:12px}.top nav a{font-size:14.5px}.top img{height:56px;width:auto}#lang{padding:0 8px;font-size:15px}}@media(max-width:365px){.top nav a{display:none}}
 </style>
-</head>
-<body>
+<header class="top"><div class="wrap"><a href="#inicio" aria-label="SPR Labor Jobs, inicio"><img src="assets/logo.svg" width="125" height="78" alt="SPR Labor Jobs"></a>
+<nav aria-label="Principal"><a href="#empresas">Empresas</a><a href="#trabajadores">Trabajadores</a><a class="tel" href="tel:+17276108746">(727) 610-8746</a><button type="button" id="lang"></button></nav></div></header>
 
-<div class="topbar">
-  <div class="wrap">
-    <div class="logo">
-      <div class="logo-mark">SPR</div>
-      <div class="logo-name">SPR JOBS<small>WORKFORCE SOLUTIONS</small></div>
-    </div>
-    <nav>
-      <a href="#how">How it works</a>
-      <a href="#companies">For Companies</a>
-      <a href="#workers">For Workers</a>
-      <a href="#zones">Zones</a>
-      <a class="cta" href="apply.html">Apply for Work</a>
-    </nav>
-  </div>
-</div>
+<main id="v-inicio" class="view">
+<style>
+/* las dos puertas forman la placa del logo: esquinas cortadas y línea naranja en el medio */
+.gate{padding:26px 0 40px}.gate .wrap{display:flex;flex-direction:column;min-height:calc(100svh - 116px)}
+.gate h1{font-size:clamp(22px,2.4vw,30px);margin-bottom:20px}
+.doors{flex:1;display:grid;grid-template-columns:1fr 10px 1fr;min-height:470px}
+.door{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:clamp(24px,3.4vw,48px);text-decoration:none}
+.door h2{font-size:clamp(28px,3.7vw,50px);max-width:11em}.door p{font-size:18px;margin:14px 0 26px;max-width:25em}
+.d1{background:var(--negro);color:#fff;clip-path:polygon(var(--cut) 0,100% 0,100% 100%,0 100%,0 var(--cut))}
+.d1 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 40%;z-index:-2;transition:transform .6s}.d1::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(#14131240,#141312e8 62%)}
+.d2{background:#E4E1DC;clip-path:polygon(0 0,100% 0,100% calc(100% - var(--cut)),calc(100% - var(--cut)) 100%,0 100%)}
+.d2 svg{flex:1 1 0;min-height:0;width:min(60%,340px);align-self:flex-end;margin:-20px 0 18px;transform-origin:50% 0;transition:transform .5s}
+.seam{background:var(--naranja)}.door:hover .btn{background:#FF8533}.door:hover .btn.k{background:var(--grafito)}.door:hover img{transform:scale(1.04)}.door:hover svg{transform:rotate(-5deg)}.door:focus-visible{outline-offset:-10px;outline-width:5px}
+@media(max-width:720px){.gate{padding:16px 0 28px}.gate .wrap{min-height:calc(100svh - 108px);padding:0 14px}.gate h1{margin:0 6px 12px;font-size:21px}.doors{grid-template-columns:1fr;grid-template-rows:1fr 8px 1fr}.door{padding:22px 20px;min-height:270px}.door h2{font-size:27px}.door p{font-size:16px;margin:8px 0 16px}.door .btn{width:100%}.d2 svg{position:absolute;z-index:-1;flex:none;width:104px;height:90px;right:10px;top:0;margin:0}}
+</style>
+<section class="gate"><div class="wrap"><h1>Empresas y trabajadores, en un solo lugar.</h1><div class="doors">
+<a class="door d1" href="#empresas"><img src="assets/obra.webp" width="1600" height="900" alt=""><h2>Buscas trabajadores para tu obra?</h2><p>Dinos cuántas personas, dónde y cuándo. Te presentamos gente ya filtrada.</p><span class="btn">Busco trabajadores</span></a>
+<span class="seam" aria-hidden="true"></span>
+<a class="door d2" href="#trabajadores"><svg viewBox="-58 -76 116 100" aria-hidden="true"><path d="M0 -76V-54" stroke="#141312" stroke-width="3"/><path d="M-37 -8.2V-16A37 37 0 0 1 -12 -51V-25A12 12 0 0 0 12 -25V-51A37 37 0 0 1 37 -16V-8.2Q37 -6.2 35 -5.8Q0 1.6 -35 -5.8Q-37 -6.2 -37 -8.2ZM-7.5 -51C-7.5 -56 -5 -58.5 0 -58.5S7.5 -56 7.5 -51V-25A7.5 7.5 0 0 1 -7.5 -25ZM-41.5 -2.8Q0 6.6 41.5 -2.8C47.5 -4.1 50 5 44 6.8Q0 18.6 -44 6.8C-50 5 -47.5 -4.1 -41.5 -2.8Z" fill="#FF6400"/></svg><h2>Quieres postularte como trabajador?</h2><p>Deja tus datos gratis. Te contactamos para la entrevista.</p><span class="btn k">Quiero postularme</span></a>
+</div></div></section>
 
-<div class="hero">
-  <div class="wrap">
-    <div class="hero-text">
-      <div class="kicker">Construction Staffing · Florida</div>
-      <h1>Crews that show up.<br><span>Ready to work.</span></h1>
-      <p>SPR Jobs connects construction companies with screened, reliable workers. You tell us how many people you need and when. We deliver candidates who are ready to start, and your company hires them directly.</p>
-      <div class="btns">
-        <a class="btn-gold" href="#companies">Request Workers</a>
-        <a class="btn-line" href="#workers">Find Work</a>
-      </div>
-    </div>
-    <div class="hero-photo"><video autoplay muted loop playsinline poster="assets/img/poster-cranes.jpg" aria-label="Construction site at dawn with tower cranes"><source src="assets/video/spr-cranes-web.mp4" type="video/mp4"></video></div>
-  </div>
-</div>
+<style>
+.flow{display:grid;grid-template-columns:1fr 1fr;gap:48px 64px;margin-top:40px}.flow h3{padding-bottom:14px;border-bottom:4px solid var(--negro)}.flow li{padding:16px 0;border-bottom:1px solid #cbc6bf;font-size:18px}.flow li b{display:block}.flow a{display:inline-block;margin-top:20px;font-weight:700;text-decoration-thickness:3px;text-decoration-color:var(--naranja);text-underline-offset:6px;padding:8px 0}
+.zon{display:grid;grid-template-columns:repeat(3,1fr);margin:38px 0 26px}.zon li{border-top:3px solid #fff;padding:18px 20px 0 0}.zon b{display:block;font-stretch:125%;font-weight:800;font-size:clamp(20px,2.3vw,29px);line-height:1.15}.zon span{display:inline-block;margin-top:12px;font-weight:700}.zon li:first-child{border-color:var(--naranja)}
+@media(max-width:720px){.flow,.zon{grid-template-columns:1fr}.zon{gap:26px}}
+</style>
+<section class="soft"><div class="wrap"><h2>El mismo puesto, visto desde los dos lados</h2><div class="flow">
+<div><h3>Si eres empresa</h3><ol><li><b>Haces tu pedido</b>Cantidad, tarea, ciudad y fecha.</li><li><b>Recibes fichas de personas filtradas</b>Todas respondieron las mismas preguntas.</li><li><b>Eliges y contratas directo</b>El trato y el pago son entre ustedes.</li></ol><a href="#empresas">Ver la propuesta para empresas</a></div>
+<div><h3>Si buscas trabajo</h3><ol><li><b>Dejas tus datos</b>Son tres pasos cortos, desde el teléfono.</li><li><b>Te contactamos</b>El equipo de SPR te hace una entrevista corta.</li><li><b>Te presentamos cuando hay un puesto para ti</b>La empresa decide a quién contrata.</li></ol><a href="#trabajadores">Ir al registro</a></div></div></div></section>
+<section class="dark"><div class="wrap"><h2>Dónde estamos en Florida</h2><ul class="zon"><li><b>Tampa y Orlando</b><span>Zona abierta</span></li><li><b>Naples y Fort Myers</b><span>La próxima en abrir</span></li><li><b>Miami y Palm Bay</b><span>En preparación</span></li></ul><p>Si estás en otra ciudad, escríbenos igual. Eso nos dice dónde abrir después.</p></div></section>
+</main>
 
-<div class="strip">
-  <div class="wrap">
-    <div class="stat"><b>24-48 h</b><span>Typical delivery</span></div>
-    <div class="stat"><b>3</b><span>Zones in Florida</span></div>
-    <div class="stat"><b>4</b><span>Languages on the line</span></div>
-    <div class="stat"><b>6:50 AM</b><span>Photo check-in daily</span></div>
-  </div>
-</div>
+<main id="v-trabajadores" class="view" hidden>
+<style>
+.reg{background:#E4E1DC;padding:56px 0 72px}.reg .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:60px;align-items:start}.reg h1{font-size:clamp(32px,3.9vw,50px)}
+.next3{margin-top:34px}.next3 li{padding:14px 0;border-top:2px solid var(--negro)}.next3 b{display:block}
+.box{background:#fff;padding:clamp(22px,3vw,40px);clip-path:polygon(0 0,100% 0,100% calc(100% - 34px),calc(100% - 34px) 100%,0 100%)}
+.bar{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:26px;font-size:15px;font-weight:600;color:var(--gris)}.bar li{border-top:6px solid #d9d5cf;padding-top:8px}.bar .on{border-color:var(--naranja);color:var(--negro)}
+fieldset{border:0;margin:0;padding:0}legend{font-stretch:125%;font-weight:800;font-size:25px;line-height:1.15;padding:0;margin-bottom:18px}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:16px}.f{display:block;font-weight:600;font-size:16px}.f small{font-weight:400;color:var(--gris);font-size:15px}
+.f input,.f select,.f textarea{display:block;width:100%;margin-top:6px;font:500 17px/1.3 Archivo,Arial,sans-serif;color:var(--negro);background:#fff;border:2px solid var(--linea);border-radius:0;padding:11px 12px;min-height:50px}.full{grid-column:1/-1}
+.opts{display:grid;gap:10px}.opt{display:grid;grid-template-columns:24px 1fr;gap:12px;border:2px solid var(--linea);padding:14px;cursor:pointer}.opt:has(:checked){border-color:var(--negro);background:var(--claro)}.opt b{display:block;line-height:1.3}.opt span{font-size:15.5px}.opt input,.ck input{width:24px;height:24px;margin:0;accent-color:var(--negro)}
+.ck{display:grid;grid-template-columns:24px 1fr;gap:12px;font-size:15px;line-height:1.45;cursor:pointer;margin-top:16px}
+.act{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}.act .btn{flex:1 1 180px}.err{margin-top:18px;border:2px solid var(--naranja);padding:12px 14px;font-weight:700}.bad{outline:3px solid var(--naranja);outline-offset:2px}.fine{font-size:15px;color:var(--gris);margin-top:16px}.hp{position:absolute;left:-9999px}
+.done:focus{outline:0}.done h2{font-size:30px}.done p{margin-top:14px}.done .demo{border:2px dashed var(--linea);padding:12px 14px;font-size:15px}
+@media(max-width:940px){.reg{padding:34px 0 48px}.reg .wrap{grid-template-columns:1fr;gap:28px}.next3{display:none}}@media(max-width:520px){.g{grid-template-columns:1fr}}
+</style>
+<section class="reg"><div class="wrap"><div><h1>Postúlate una vez. Te contactamos para la entrevista.</h1><p class="lead">Es gratis y puedes hacerlo desde el teléfono. No necesitas currículum.</p>
+<ol class="next3"><li><b>Cargas tus datos</b>Quién eres, qué sabes hacer y cuándo puedes.</li><li><b>Te contactamos</b>Una entrevista corta, en español o en inglés.</li><li><b>Tu ficha queda lista</b>Te contactamos cuando un puesto encaja contigo.</li></ol></div>
+<div class="box"><form id="wf" novalidate><ol class="bar" aria-label="Pasos"><li class="on">Tus datos</li><li>Tu trabajo</li><li>Tu entrevista</li></ol>
+<fieldset class="st"><legend>Cómo te encontramos</legend><div class="g">
+<label class="f full">Nombre completo<input id="w-name" name="full_name" required maxlength="80" autocomplete="name"></label>
+<label class="f">Teléfono móvil<input id="w-phone" name="phone" type="tel" inputmode="tel" required maxlength="25" autocomplete="tel" placeholder="(555) 555-5555"></label>
+<label class="f">Ciudad donde vives<input id="w-city" name="city" required maxlength="60" autocomplete="address-level2"></label>
+<label class="f full"><span>Correo <small>(opcional)</small></span><input id="w-mail" name="email" type="email" maxlength="120" autocomplete="email"></label></div></fieldset>
+<fieldset class="st" hidden><legend>Qué sabes hacer</legend><div class="g">
+<label class="f full">En qué trabajas<input id="w-work" name="work_type" required maxlength="80" placeholder="Cuéntalo con tus palabras"></label>
+<label class="f">Experiencia<select id="w-exp" name="experience" required><option value="">Elige</option><option>Estoy empezando</option><option>1 a 2 años</option><option>3 a 5 años</option><option>Más de 5 años</option></select></label>
+<label class="f">Puedes empezar<select id="w-start" name="availability" required><option value="">Elige</option><option value="Available immediately">Ya mismo</option><option value="Available within one week">En una semana</option><option value="Available within one month">En un mes</option><option value="Weekends only">Solo fines de semana</option></select></label>
+<label class="f">Herramientas propias<select id="w-tools" name="tools" required><option value="">Elige</option><option>Sí, completas</option><option>Algunas</option><option>No tengo</option></select></label>
+<label class="f">Cómo llegas a la obra<select id="w-ride" name="transport" required><option value="">Elige</option><option>Vehículo propio</option><option>Me llevan</option><option>Transporte público</option></select></label>
+<label class="f full">Tienes autorización para trabajar en Estados Unidos?<select id="w-auth" name="work_authorization" required><option value="">Elige</option><option>Sí</option><option>No</option></select></label></div></fieldset>
+<fieldset class="st" hidden><legend>Cuándo te contactamos</legend><input type="hidden" name="channel" value="persona">
+<p>El equipo de SPR te llama para una entrevista corta.</p>
+<div class="g" style="margin-top:18px"><label class="f">Mejor horario<select id="w-time" name="best_time"><option>Mañana, de 9 a 12</option><option>Tarde, de 12 a 5</option><option>Después del trabajo, de 5 a 8</option></select></label><label class="f">Idioma<select id="w-lang" name="interview_language"><option>Español</option><option>Inglés</option></select></label></div>
+<label class="ck"><input type="checkbox" id="w-contact" name="contact_consent" required><span id="ctext"></span></label>
+<label class="ck"><input type="checkbox" id="w-share" name="share_consent" required><span>Tengo 18 años o más, y SPR puede compartir mi solicitud con empresas que tengan un puesto para mí. Hace falta para registrarse.</span></label>
+<label class="ck"><input type="checkbox" id="w-sms" name="sms_consent"><span>Opcional: acepto recibir mensajes de texto de SPR GROUP LLC sobre oportunidades de trabajo, mi solicitud y horarios. La frecuencia varía. Pueden aplicarse tarifas de mensajes y datos. Responde STOP para dejar de recibirlos o HELP para pedir ayuda. No es condición para postularse ni para conseguir empleo.</span></label></fieldset>
+<div class="hp" aria-hidden="true"><label>Website<input id="w-site" name="website" tabindex="-1" autocomplete="off"></label></div>
+<p class="err" role="alert" hidden></p><div class="act"><button type="button" class="btn o back" hidden>Volver</button><button class="btn go" type="submit">Continuar</button></div>
+<p class="fine">Gratis siempre. Lee la <a href="#privacidad">política de privacidad</a> y los <a href="#terminos">términos</a>.</p></form></div></div></section>
 
-<section id="how">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>How it works</h2>
-      <p>Four steps between your order and a crew on your site. No paperwork marathons, no chasing people on the phone.</p>
-    </div>
-    <div class="steps">
-      <div class="step"><div class="n">01</div><h3>You place the order</h3><p>Trade, headcount, site and start date. Your supervisor can order by phone or message, in minutes.</p></div>
-      <div class="step"><div class="n">02</div><h3>We screen the people</h3><p>Every candidate is interviewed, filtered by trade and experience, and checked for work documents.</p></div>
-      <div class="step"><div class="n">03</div><h3>You approve the crew</h3><p>You get the shortlist with the key data and confirm who starts. Nobody is sent without your approval.</p></div>
-      <div class="step"><div class="n">04</div><h3>They show up, verified</h3><p>Daily photo check-in from the site with time and location. If someone does not show, the waitlist covers the spot.</p></div>
-    </div>
-  </div>
-</section>
+<style>
+.call .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}.asks{columns:2;column-gap:36px}.asks li{break-inside:avoid;padding:11px 0;border-top:1px solid #5c564f;font-weight:600}
+.word{display:grid;grid-template-columns:1fr 1fr;gap:34px 64px;margin-top:40px}.word h3{font-size:24px;margin-bottom:8px}.word li{border-top:4px solid var(--negro);padding-top:18px}
+.faq .wrap{display:grid;grid-template-columns:1fr 1.8fr;gap:56px}details{border-top:2px solid var(--negro)}details:last-child{border-bottom:2px solid}summary{cursor:pointer;font-weight:700;font-size:19px;padding:18px 40px 18px 0;position:relative;list-style:none}summary::-webkit-details-marker{display:none}summary::after{content:"";position:absolute;right:6px;top:24px;width:10px;height:10px;border:solid var(--naranja);border-width:0 4px 4px 0;transform:rotate(45deg)}details[open] summary::after{transform:rotate(225deg);top:30px}details p{padding:0 40px 20px 0;color:var(--gris)}
+@media(max-width:940px){.call .wrap,.faq .wrap{grid-template-columns:1fr;gap:34px}}@media(max-width:620px){.word{grid-template-columns:1fr}}
+</style>
+<section class="dark call"><div class="wrap"><div><h2>Así es la entrevista</h2><p class="lead">Es corta y todos responden las mismas preguntas.</p></div><ul class="asks"><li>Tu trabajo</li><li>Tu experiencia</li><li>Tu ciudad</li><li>Herramientas</li><li>Transporte</li><li>Certificaciones</li><li>Horarios</li><li>Nivel de inglés</li></ul>
+</div></section>
+<section><div class="wrap"><h2>Nuestra palabra contigo</h2><ul class="word"><li><h3>No te cuesta nada</h3><p>Si alguien te pide dinero en nombre de SPR, no es SPR.</p></li><li><h3>Un aviso es un puesto abierto</h3><p>Publicamos cuando una empresa pidió gente. Cuando se cubre, lo bajamos.</p></li><li><h3>Tú eliges cuándo te contactamos</h3><p>Nos dices el horario que te queda bien. Puedes cortarlo cuando quieras.</p></li><li><h3>Tus datos no se venden</h3><p>Tu ficha la ve una empresa con un puesto para ti. Pídenos borrarla cuando quieras.</p></li></ul></div></section>
+<section class="faq soft"><div class="wrap"><h2>Preguntas de quienes se postulan</h2><div>
+<details><summary>Me asegura un trabajo?</summary><p>No. La empresa decide a quién contrata. Nosotros hacemos que te tengan en cuenta cuando hay un puesto para ti.</p></details>
+<details><summary>Quién me paga?</summary><p>La empresa que te contrata. Antes de aceptar, acuerdas con ella el pago, el horario y la tarea.</p></details>
+<details><summary>Puedo decir que no a un puesto?</summary><p>Sí. Decir que no a un puesto no te saca de la lista.</p></details>
+<details><summary>Qué documentos necesito?</summary><p>Para registrarte, ninguno. Si una empresa te contrata, ella te pide los documentos de identidad y de trabajo. No envíes tu número de Seguro Social por este formulario.</p></details>
+<details><summary>Y si no puedo atender la llamada?</summary><p>Puedes llamar o escribir al (727) 610-8746.</p></details></div></div></section>
+</main>
 
-<section class="companies" id="companies">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Built for companies that run on crews</h2>
-    </div>
-    <div class="cols">
-      <ul class="check">
-        <li><b>One order, one call.</b> Your supervisor asks, we handle the search, the calls and the filtering.</li>
-        <li><b>Your own roster, growing.</b> Every worker we place is recorded in your panel, ready to be called back.</li>
-        <li><b>No-shows covered.</b> A live waitlist per zone backs every order, so a missing worker does not stop your site.</li>
-        <li><b>Full visibility.</b> Orders, candidates, attendance and hours approved, in your dashboard, in real time.</li>
-      </ul>
-      <div class="model-box">
-        <h3>How the model works</h3>
-        <p>SPR Jobs is <b>not a temp agency</b>. We do not employ your crew and we do not run your payroll. We recruit, screen and deliver the people. <b>Your company hires them directly</b> and pays them as your own team. SPR charges a simple subscription for the system and the service.</p>
-      </div>
-    </div>
-    <div class="companies-video">
-      <video autoplay muted loop playsinline poster="assets/img/poster-cleaning.jpg" aria-label="Commercial cleaning team entering an office building"><source src="assets/video/spr-cleaning-web.mp4" type="video/mp4"></video>
-      <p>More than construction: the same system staffs cleaning crews for offices and facilities, and the other crews your operation runs on.</p>
-    </div>
-  </div>
-</section>
+<main id="v-empresas" class="view" hidden>
+<style>
+.ch{position:relative;isolation:isolate;overflow:hidden;padding:76px 0 84px}.ch>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}.ch::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#141312f2 25%,#14131270)}.ch h1{max-width:14em}.ch .act{max-width:520px}.ch .o{color:#fff}
+.quo{background:#E4E1DC}.quo .two{display:grid;grid-template-columns:1fr 1fr;gap:52px;margin-top:38px;align-items:start}
+.sheet{background:#fff;padding:clamp(22px,3vw,40px);clip-path:polygon(34px 0,100% 0,100% 100%,0 100%,0 34px);position:sticky;top:96px}.sheet header{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:4px solid var(--naranja);padding-bottom:12px;margin-bottom:20px}.sheet header img{height:74px}.sheet header p{text-align:right;font-size:15px;color:var(--gris)}
+.sheet h3{font-size:clamp(23px,2.3vw,30px);overflow-wrap:anywhere}.sheet dl{margin:20px 0}.sheet dl div{display:grid;grid-template-columns:8.5em 1fr;gap:12px;padding:9px 0;border-top:1px solid #d9d5cf}.sheet dt{color:var(--gris)}.sheet dd{font-weight:700;overflow-wrap:anywhere}.sheet h4{margin:18px 0 6px;font-size:17px}.sheet ul{padding-left:20px;list-style:disc}
+@media(max-width:940px){.quo .two{grid-template-columns:1fr;gap:28px}.sheet{position:static}}@media(max-width:620px){.ch{padding:48px 0 54px}}
+</style>
+<section class="ch dark"><img src="assets/obra.webp" width="1600" height="900" alt=""><div class="wrap"><h1>Tu obra necesita gente. Nosotros la encontramos y la filtramos.</h1><p class="lead">Deja de revisar solicitudes que no sirven. Recibes fichas de personas ya entrevistadas, eliges y contratas directo.</p><div class="act"><a class="btn" href="#pedido" data-to="pedido">Armar mi propuesta</a><a class="btn o" href="tel:+17276108746">(727) 610-8746</a></div></div></section>
 
-<section class="workers" id="workers">
-  <div class="wrap">
-    <div class="cols">
-      <div class="workers-photo"><video autoplay muted loop playsinline poster="assets/img/poster-crew.jpg" aria-label="Construction crew walking at sunrise"><source src="assets/video/spr-crew-web.mp4" type="video/mp4"></video></div>
-      <div>
-        <div class="sec-head" style="margin-bottom:18px">
-          <h2>Looking for steady work</h2>
-          <p>Apply once and stay in the roster. When a site near you needs people, we call you first. Applying is free for workers, always.</p>
-        </div>
-        <ul class="check">
-          <li><b>Real jobs, real companies.</b> You are hired directly by the construction company.</li>
-          <li><b>We speak your language.</b> English, Spanish, Portuguese and Haitian Creole.</li>
-          <li><b>Your record works for you.</b> Good attendance puts you first in line for the next job.</li>
-        </ul>
-        <div class="btns">
-          <a class="btn-gold" href="apply.html">Apply Now</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<style>
+.gain{display:grid;grid-template-columns:repeat(3,1fr);gap:0 44px;margin-top:40px}.gain li{border-top:4px solid var(--negro);padding:18px 0 26px}.gain h3{margin-bottom:8px;font-size:22px}
+.fic .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}.card{background:#fff;color:var(--negro);padding:28px 30px;clip-path:polygon(28px 0,100% 0,100% calc(100% - 28px),calc(100% - 28px) 100%,0 100%,0 28px)}.card h3{font-size:25px;padding-left:10px}.card>p{padding-left:10px;color:var(--gris)}.card dl{margin-top:16px}.card dl div{display:grid;grid-template-columns:8.5em 1fr;gap:12px;padding:10px;border-top:1px solid #d9d5cf}.card dt{color:var(--gris)}.card dd{font-weight:700}
+@media(max-width:940px){.gain{grid-template-columns:1fr}.fic .wrap{grid-template-columns:1fr;gap:34px}}
+</style>
+<section><div class="wrap"><h2>Lo que deja de ser tu problema</h2><ul class="gain"><li><h3>Buscar</h3><p>Empezamos por las personas ya registradas. Si no alcanzan, publicamos un aviso para tu pedido.</p></li><li><h3>Filtrar</h3><p>Cada persona pasa por la misma entrevista: experiencia, zona, herramientas, transporte y disponibilidad.</p></li><li><h3>Insistir</h3><p>Nosotros contactamos y hacemos seguimiento. Tú hablas con quienes encajan.</p></li></ul></div></section>
 
-<section class="zones" id="zones">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2>Where we operate</h2>
-      <p>Three zones across Florida, each with its own supervisor and its own roster of workers.</p>
-    </div>
-    <div class="zone-grid">
-      <div class="zone"><h3>Tampa · Orlando</h3><p>Pilot zone, live now. Crews for residential and commercial sites across the corridor.</p></div>
-      <div class="zone"><h3>Naples · Fort Myers</h3><p>Southwest coast zone, opening next. Roster building already under way.</p></div>
-      <div class="zone"><h3>Miami · Palm Bay</h3><p>Atlantic corridor zone, in preparation. Companies can register interest today.</p></div>
-    </div>
-  </div>
-</section>
+<section class="quo" id="pedido"><div class="wrap"><h2>Arma tu propuesta ahora</h2><p class="lead">Completa tu pedido y mira cómo queda. Te respondemos con el precio, sin compromiso.</p><div class="two">
+<form id="cf" novalidate><div class="g">
+<label class="f">Cuántas personas<input id="c-n" name="headcount" type="number" inputmode="numeric" min="1" max="999" required></label>
+<label class="f">Desde cuándo<input id="c-date" name="start_date" type="date" required></label>
+<label class="f full">Para qué trabajo<input id="c-work" name="work_needed" required maxlength="80" placeholder="Describe la tarea"></label>
+<label class="f">Ciudad de la obra<input id="c-city" name="city" required maxlength="60"></label>
+<label class="f">Por cuánto tiempo<select id="c-dur" name="duration"><option>Todavía no lo sé</option><option>Unos días</option><option>Unas semanas</option><option>Unos meses</option><option>Personal fijo</option></select></label>
+<label class="f full">Cómo quieres trabajar con SPR<select id="c-plan" name="plan"><option>Un pedido puntual</option><option>Búsqueda continua, por suscripción</option><option>Quiero que me orienten</option></select></label>
+<label class="f">Tu nombre<input id="c-name" name="full_name" required maxlength="80" autocomplete="name"></label>
+<label class="f">Empresa<input id="c-co" name="company" required maxlength="80" autocomplete="organization"></label>
+<label class="f">Teléfono<input id="c-phone" name="phone" type="tel" inputmode="tel" required maxlength="25" autocomplete="tel" placeholder="(555) 555-5555"></label>
+<label class="f">Correo de trabajo<input id="c-mail" name="email" type="email" required maxlength="120" autocomplete="email"></label>
+<label class="f full"><span>Horario y requisitos <small>(opcional)</small></span><textarea id="c-notes" name="notes" rows="3" maxlength="800"></textarea></label></div>
+<div class="hp" aria-hidden="true"><label>Website<input id="c-site" name="website" tabindex="-1" autocomplete="off"></label></div>
+<p class="err" role="alert" hidden></p><div class="act"><button class="btn k" type="submit">Pedir mi propuesta con precio</button></div><p class="fine">Usamos estos datos solo para responder tu pedido. <a href="#privacidad">Política de privacidad</a>.</p></form>
+<aside class="sheet" aria-label="Vista previa de tu propuesta"><header><img src="assets/logo.svg" width="118" height="74" alt=""><p>Propuesta de personal<br>Vista previa</p></header><h3 id="p-t"></h3><dl id="p-d"></dl><h4>Qué hace SPR</h4><ul><li>Busca gente para este pedido</li><li>Entrevista y filtra a cada persona</li><li>Te entrega las fichas que encajan</li></ul><h4>Qué hace tu empresa</h4><ul><li>Elige a quién contratar</li><li>Verifica documentos, contrata y paga directo</li><li>Dirige el trabajo y su seguridad</li></ul></aside></div></div></section>
 
-<footer>
-  <div class="wrap">
-    <div><b>SPR JOBS</b><br>SPR Group LLC · Tampa, Florida<br>info@sprjobs.com · +1 (727) 610-8746</div>
-    <div><a href="privacy.html" style="color:#8fa5bb">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html" style="color:#8fa5bb">Terms of Service</a> &nbsp;·&nbsp; <a href="login.html" style="color:#8fa5bb">Client Login</a></div>
-    <div>© 2026 SPR Group LLC. All rights reserved.</div>
-  </div>
-</footer>
+<section class="dark fic"><div class="wrap"><div><h2>Esto es lo que recibes</h2><p class="lead">Una ficha corta por persona, con lo que necesitas para decidir. Sin currículums de tres páginas.</p></div><div class="card"><h3>Carlos M.</h3><p>Ficha de ejemplo, persona ficticia</p><dl><div><dt>Experiencia</dt><dd>6 años en la tarea pedida</dd></div><div><dt>Zona</dt><dd>Tampa, llega en vehículo propio</dd></div><div><dt>Herramientas</dt><dd>Propias, completas</dd></div><div><dt>Disponible</dt><dd>Desde el lunes, turno mañana</dd></div><div><dt>Idiomas</dt><dd>Español, inglés básico</dd></div></dl></div></div></section>
 
-</body>
-</html>
+<style>
+.cmp{width:100%;border-collapse:collapse;margin-top:36px;font-size:17px}.cmp th,.cmp td{text-align:left;padding:15px 16px;border-top:1px solid #cbc6bf;vertical-align:top}.cmp thead th{border:0;font-stretch:115%;font-weight:800;font-size:18px}.cmp .s{background:var(--negro);color:#fff;border-color:#4b4640;font-weight:600}.cmp thead .s{box-shadow:inset 0 6px var(--naranja)}
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:38px}.plans>div{background:#fff;padding:34px clamp(22px,3vw,40px)}.plans>div:last-child{background:var(--negro);color:#fff}.plans h3{font-size:27px;margin-bottom:10px}.plans li{padding:12px 0;border-top:1px solid #a49d95;font-weight:600}.plans ul{margin:20px 0 26px}
+.end{text-align:center}.end .btn{margin-top:28px}
+@media(max-width:720px){.plans{grid-template-columns:1fr}.cmp thead{display:none}.cmp tr{display:block;padding:14px 0;border-top:2px solid var(--negro)}.cmp th,.cmp td{display:block;border:0;padding:6px 12px}.cmp tbody th{font-size:19px;padding-left:0}.cmp td::before{content:attr(data-l) ": ";font-weight:800}}
+</style>
+<section><div class="wrap"><h2>Tres formas de cubrir un puesto</h2><table class="cmp"><thead><tr><th></th><th>Buscar por tu cuenta</th><th>Agencia temporal</th><th class="s">SPR</th></tr></thead><tbody>
+<tr><th>Quién busca y filtra</th><td data-l="Por tu cuenta">Tú o tu equipo</td><td data-l="Agencia temporal">La agencia</td><td class="s" data-l="SPR">SPR</td></tr>
+<tr><th>Quién elige a la persona</th><td data-l="Por tu cuenta">Tú</td><td data-l="Agencia temporal">Suele elegir la agencia</td><td class="s" data-l="SPR">Tú</td></tr>
+<tr><th>Quién contrata y paga el salario</th><td data-l="Por tu cuenta">Tu empresa</td><td data-l="Agencia temporal">La agencia, y te factura por hora</td><td class="s" data-l="SPR">Tu empresa, directo</td></tr>
+<tr><th>Con quién queda la relación</th><td data-l="Por tu cuenta">Contigo</td><td data-l="Agencia temporal">Con la agencia</td><td class="s" data-l="SPR">Contigo</td></tr></tbody></table></div></section>
+<section class="soft"><div class="wrap"><h2>Elige cómo trabajar con nosotros</h2><div class="plans"><div><h3>Pedido puntual</h3><p>Para cubrir un puesto o un equipo en una obra concreta.</p><ul><li>Un pedido, una búsqueda</li><li>Fichas de personas filtradas</li><li>Precio según cantidad y zona</li></ul><a class="btn k" href="#pedido" data-to="pedido" data-plan="0">Pedir propuesta</a></div><div><h3>Búsqueda continua</h3><p>Para empresas que necesitan gente durante todo el año.</p><ul><li>Suscripción con pedidos recurrentes</li><li>Seguimos buscando entre un pedido y otro</li><li>Precio según el volumen que necesites</li></ul><a class="btn" href="#pedido" data-to="pedido" data-plan="1">Pedir propuesta</a></div></div></div></section>
+<section class="faq"><div class="wrap"><h2>Preguntas de empresas</h2><div>
+<details><summary>Cuánto cuesta?</summary><p>Depende de cuántas personas necesitas, para qué y dónde. Envía el pedido y te respondemos con el precio antes de empezar.</p></details>
+<details><summary>SPR es el empleador?</summary><p>No. SPR no emplea, no maneja nómina y no alquila personal. Tu empresa contrata a la persona y le paga directo, con los impuestos y seguros que correspondan.</p></details>
+<details><summary>Cómo filtran a las personas?</summary><p>Con una entrevista igual para todos sobre experiencia, zona, herramientas, transporte y disponibilidad. Tu empresa hace la verificación final de documentos y referencias.</p></details>
+<details><summary>Hay un mínimo de personas?</summary><p>No. Puedes pedir una sola.</p></details>
+<details><summary>Y si ninguna persona me convence?</summary><p>Nos dices qué faltó y ajustamos la búsqueda. No tienes obligación de contratar a nadie.</p></details></div></div></section>
+<section class="dark end"><div class="wrap"><h2>Dinos cuánta gente te falta</h2><a class="btn" href="#pedido" data-to="pedido">Armar mi propuesta</a></div></section>
+</main>
+
+<style>.legal .wrap{max-width:860px}.legal h2{font-size:22px;margin:32px 0 10px}.legal p,.legal li{margin-bottom:12px}.legal ul{list-style:disc;padding-left:22px}</style>
+<main id="v-privacidad" class="view legal" lang="en" hidden>
+<section class="legal"><div class="wrap"><h1>Privacy Policy</h1>
+    <p class="updated">SPR GROUP LLC &middot; Last updated: December 19, 2026</p>
+
+    <p>SPR GROUP LLC ("SPR", "we", "us") is a staffing and recruiting company organized as a limited liability company in Puerto Rico and operating in the United States. This Privacy Policy explains what information we collect through this website and our recruiting services, how we use it, and the choices you have.</p>
+
+    <h2>Information we collect</h2>
+    <ul>
+      <li><strong>Application information:</strong> when you apply for work, we collect your name, mobile phone number, email address, city, work experience, availability and any other information you provide in the application.</li>
+      <li><strong>Employer inquiries:</strong> when a company contacts us, we collect the contact person's name, company, phone, email and the details of the staffing request.</li>
+      <li><strong>Communications:</strong> records of calls, text messages and emails exchanged with our recruiting team.</li>
+      <li><strong>Onboarding information:</strong> if you are placed for work, additional information may be collected during onboarding by our human resources team through secure channels.</li>
+    </ul>
+
+    <h2>How we use your information</h2>
+    <ul>
+      <li>To match you with job opportunities that fit your experience, location and availability.</li>
+      <li>To contact you about applications, interviews, job offers, scheduling and attendance.</li>
+      <li>To present qualified candidate profiles to client companies with openings.</li>
+      <li>To operate, maintain and improve our recruiting services.</li>
+      <li>To comply with legal obligations.</li>
+    </ul>
+
+    <h2>Text messaging</h2>
+    <p>If you opt in on our application form, we may send you text messages about job opportunities, application updates and scheduling. Message frequency varies. Message and data rates may apply. You can opt out at any time by replying STOP, and get help by replying HELP. Consent to receive text messages is not a condition of applying or of employment.</p>
+    <p><strong>We do not share, sell or rent mobile phone numbers or text messaging opt-in information with third parties or affiliates for their marketing purposes.</strong> Mobile information is used only to operate our recruiting services as described in this policy.</p>
+
+    <h2>How we share information</h2>
+    <ul>
+      <li><strong>Client companies:</strong> candidate profiles are shared with client companies that have openings matching your profile, so they can evaluate and approve placements.</li>
+      <li><strong>Service providers:</strong> vendors that help us operate our systems (such as our customer management platform and messaging providers) process information only on our behalf.</li>
+      <li><strong>Legal requirements:</strong> we may disclose information when required by law or to protect our rights and the safety of others.</li>
+    </ul>
+    <p>We do not sell your personal information.</p>
+
+    <h2>Data retention and security</h2>
+    <p>We keep application and placement records for as long as needed to provide our services and meet legal requirements. We use reasonable administrative and technical safeguards to protect your information. No system is completely secure, and we cannot guarantee absolute security.</p>
+
+    <h2>Cookies and tracking technologies</h2>
+    <p>This website does not use advertising or behavioral tracking cookies. Our hosting provider and font provider may process basic technical data (such as your IP address and browser type) in server logs to deliver the site securely. If you continue to an application or portal hosted by our service providers, those platforms may use their own cookies, governed by their own privacy policies. You can control cookies through your browser settings; the core pages of this site work with cookies disabled.</p>
+
+    <h2>Your choices</h2>
+    <p>You may request access to, correction of, or deletion of your personal information, and you may withdraw messaging consent at any time, by contacting us using the information below. Withdrawing consent or deleting your information may remove you from consideration for future openings.</p>
+
+    <h2>Children</h2>
+    <p>Our services are intended for adults seeking employment. We do not knowingly collect information from anyone under 18 years of age.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>We may update this Privacy Policy from time to time. The current version will always be posted on this page with its last updated date.</p>
+
+    <h2>Contact us</h2>
+    <p>SPR GROUP LLC<br>
+    Email: info@sprjobs.com</p>
+</div></section></main>
+<main id="v-terminos" class="view legal" lang="en" hidden>
+<section class="legal"><div class="wrap"><h1>Terms &amp; Conditions</h1>
+    <p class="updated">SPR GROUP LLC &middot; Last updated: December 19, 2026</p>
+
+    <p>These Terms &amp; Conditions govern your use of the website and recruiting services of SPR GROUP LLC ("SPR", "we", "us"), a limited liability company organized in Puerto Rico and operating in the United States. By using this website or submitting an application, you agree to these terms.</p>
+
+    <h2>Eligibility</h2>
+    <p>You must be at least 18 years old to use this website, submit an application or receive our recruiting services. By using this website you confirm that you are 18 years of age or older.</p>
+
+    <h2>Our services</h2>
+    <p>SPR provides staffing and recruiting services: we recruit, screen and refer laborers and general construction personnel to client companies, and we help workers find job opportunities with those companies. SPR is not a job board, and submitting an application does not guarantee an interview, a placement or employment.</p>
+
+    <h2>Worker applications</h2>
+    <ul>
+      <li>Information you submit must be accurate and complete. Inaccurate information may remove you from consideration.</li>
+      <li>Applying is free. SPR never charges workers a fee to apply or to be considered for a placement.</li>
+      <li>Placement terms, pay rates, schedules and job duties are confirmed with you before each job start.</li>
+      <li>Employment terms for a given assignment depend on the arrangement confirmed for that assignment and will be explained during onboarding.</li>
+    </ul>
+
+    <h2>Employer services</h2>
+    <p>Staffing services for client companies are provided under the commercial terms agreed with each client. Candidate profiles are provided for evaluation of the related opening only and may not be used to circumvent SPR's services.</p>
+
+    <h2>Text messaging terms</h2>
+    <ul>
+      <li>By opting in on our application form, you agree to receive text messages from SPR GROUP LLC about job opportunities, application updates and scheduling at the mobile number you provided.</li>
+      <li>Message frequency varies. Message and data rates may apply depending on your mobile carrier and plan.</li>
+      <li>Reply STOP to opt out at any time. Reply HELP for assistance.</li>
+      <li>Consent to receive text messages is not a condition of applying, of any purchase, or of employment.</li>
+      <li>Carriers are not liable for delayed or undelivered messages.</li>
+    </ul>
+
+    <h2>Acceptable use</h2>
+    <p>You agree not to use this website or our services for any unlawful purpose, not to submit false or misleading information, and not to interfere with the operation of the website or our systems.</p>
+
+    <h2>Website content</h2>
+    <p>The content of this website is provided for general information. Job openings, availability and timelines change frequently and are confirmed directly with our team. We may update the website and these terms at any time; the current version posted here applies.</p>
+
+    <h2>Limitation of liability</h2>
+    <p>To the fullest extent permitted by law, SPR is not liable for indirect, incidental or consequential damages arising from the use of this website or our recruiting services, including hiring decisions made by client companies or a worker's decision to accept or decline an assignment.</p>
+
+    <h2>Governing law</h2>
+    <p>These terms are governed by the laws of the Commonwealth of Puerto Rico and, where applicable, the laws of the state where the services are provided.</p>
+
+    <h2>Contact us</h2>
+    <p>SPR GROUP LLC<br>
+    Email: info@sprjobs.com</p>
+</div></section></main>
+
+<style>
+.foot{background:#0B0A09;color:#F1F0EE;padding:52px 0 30px}.foot .wrap{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:36px}.foot img{height:104px;margin:-12px 0 6px -6px}.foot h2{font-size:17px;margin-bottom:8px}.foot div>a:not(.lg){display:block;padding:8px 0;text-decoration:none}.foot a:hover{text-decoration:underline}.foot .copy{grid-column:1/-1;font-size:15px}.foot p{max-width:24em}.foot small{font-size:14px}
+@media(max-width:820px){.foot .wrap{grid-template-columns:1fr 1fr}.foot .fl{grid-column:1/-1}}
+</style>
+<footer class="foot"><div class="wrap"><div class="fl"><img src="assets/logo-sobre-negro.svg" width="166" height="104" alt="SPR Labor Jobs"><p>Conectamos empresas con personal filtrado. La empresa contrata directo.</p></div><div><h2>Sitio</h2><a href="#empresas">Busco trabajadores</a><a href="#trabajadores">Quiero postularme</a></div><div><h2>Contacto</h2><a href="tel:+17276108746">(727) 610-8746</a><a href="mailto:info@sprjobs.com">info@sprjobs.com</a></div><div><h2>Legal</h2><a href="#privacidad">Política de privacidad</a><a href="#terminos">Términos y condiciones</a><small>Textos legales en inglés.</small></div><p class="copy">© 2026 SPR GROUP LLC</p></div></footer>
+<script src="assets/config.js"></script>
+<script src="assets/en.js"></script>
+<script>{
+const $=i=>document.getElementById(i),cfg=window.SPR||{demo:true},V=['inicio','trabajadores','empresas','privacidad','terminos'];
+// Idioma: cada enlace tiene su versión (#empresas y #companies). Sin enlace, vale lo último elegido o el idioma del navegador.
+const EN=window.SPR_EN||{},H={inicio:'home',trabajadores:'workers',empresas:'companies',pedido:'request',privacidad:'privacy',terminos:'terms'},ES=Object.fromEntries(Object.entries(H).map(([a,b])=>[b,a]));
+let L='es';const t=(k,o={})=>(L==='en'&&k in EN?EN[k]:k).replace(/\{(\w)\}/g,(_,x)=>o[x]);
+const N=[],redo=[];document.querySelectorAll('option').forEach(o=>{if(!o.hasAttribute('value'))o.value=o.text});
+{const w=document.createTreeWalker(document.body,4,n=>n.data.trim()&&!n.parentElement.closest('script,style,.legal,#lang')?1:2);while(w.nextNode()){const n=w.currentNode,k=n.data.trim().replace(/\s+/g,' '),[,a,,b]=n.data.match(/^(\s*)([^]*?)(\s*)$/);if(k in EN)N.push(()=>n.data=a+t(k)+b)}
+document.querySelectorAll('[placeholder],[aria-label],[data-l]').forEach(e=>['placeholder','aria-label','data-l'].forEach(a=>{const k=e.getAttribute(a);if(k in EN)N.push(()=>e.setAttribute(a,t(k)))}));
+document.querySelectorAll('a[href^="#"]').forEach(a=>{const k=a.hash.slice(1);if(k in H)N.push(()=>a.setAttribute('href','#'+(L==='en'?H[k]:k)))})}
+const lang=l=>{L=l;document.documentElement.lang=l;try{localStorage.setItem('spr-lang',l)}catch{}N.forEach(f=>f());redo.forEach(f=>f());const b=$('lang'),s=innerWidth<721;b.textContent=l==='en'?(s?'ES':'Español'):(s?'EN':'English');b.lang=l==='en'?'es':'en';b.setAttribute('aria-label',l==='en'?'Ver en español':'View in English')};
+const T={inicio:'SPR Labor Jobs',trabajadores:'Postúlate | SPR Labor Jobs',empresas:'Personal para tu obra | SPR Labor Jobs',privacidad:'Privacidad | SPR Labor Jobs',terminos:'Términos | SPR Labor Jobs'};
+const show=()=>{const x=location.hash.slice(1),h=ES[x]||x;if(ES[x]&&L!=='en')lang('en');else if(H[x]&&L!=='es')lang('es');const p=h==='pedido',k=p?'empresas':V.includes(h)?h:'inicio';V.forEach(v=>$('v-'+v).hidden=v!==k);document.title=t(T[k]);
+ document.querySelectorAll('.top nav a').forEach(a=>[k,H[k]].includes(a.hash.slice(1))?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ if(p)$('pedido').scrollIntoView();else scrollTo({top:0,behavior:'instant'})};
+addEventListener('hashchange',show);
+document.querySelectorAll('[data-to]').forEach(a=>a.addEventListener('click',e=>{if(a.dataset.plan){$('c-plan').selectedIndex=+a.dataset.plan;prop()}if(['#pedido','#request'].includes(location.hash)){e.preventDefault();$('pedido').scrollIntoView()}}));
+
+const digits=v=>v.replace(/\D/g,'').replace(/^1(?=\d{10}$)/,'');
+const check=(box,err)=>{let first,msg='';box.querySelectorAll('input,select,textarea').forEach(i=>{if(i.name==='website')return;let m='';
+ if(i.required&&(i.type==='checkbox'?!i.checked:!i.value.trim()))m=i.type==='checkbox'?'Para seguir, marca los permisos que hacen falta.':'Falta completar lo que está marcado.';
+ else if(i.type==='tel'&&i.value&&digits(i.value).length!==10)m='Revisa el teléfono: tiene que tener 10 números.';
+ else if(!i.checkValidity())m=i.type==='email'?'Revisa el correo.':i.type==='date'?'La fecha tiene que ser hoy o después.':'Revisa lo que está marcado.';
+ i.classList.toggle('bad',!!m);i.setAttribute('aria-invalid',!!m);if(m&&!first){first=i;msg=m}});err.textContent=msg&&t(msg);err.hidden=!msg;first?.focus();return!first};
+// Sin workflow de pedidos todavía: se arma un correo a info@sprjobs.com y se avisa que falta enviarlo.
+const mail=err=>{const b=[...$('p-d').children].map(d=>d.children[0].textContent+': '+d.children[1].textContent).concat([val('c-name'),val('c-phone'),val('c-mail'),val('c-notes')]).filter(Boolean).join('\n');
+ const a=document.createElement('a');a.href='mailto:info@sprjobs.com?subject='+encodeURIComponent('SPR: '+$('p-t').textContent)+'&body='+encodeURIComponent(b);a.textContent=t('Abrir el correo con mi pedido');err.replaceChildren(t('Falta un paso: envía el correo ya escrito a info@sprjobs.com.')+' ',a);err.hidden=false;a.focus()};
+const send=(f,url,title,lines)=>{const err=f.querySelector('.err'),ok=()=>{const d=document.createElement('div');d.className='done';d.tabIndex=-1;d.setAttribute('role','status');
+  const draw=()=>d.replaceChildren(...[['h2',title()],...lines().map(l=>['p',l]),...(cfg.demo?[['p',t('Versión de prueba: no se envió ni se guardó nada.'),'demo']]:[])].map(([g,x,c])=>{const e=document.createElement(g);e.textContent=x;if(c)e.className=c;return e}));draw();redo.push(draw);f.replaceWith(d);d.focus({preventScroll:true});d.scrollIntoView({block:'center'})};
+ if(f.elements.website.value)return;if(cfg.demo)return ok();const bad=()=>{err.textContent=t('No se pudo enviar. Prueba de nuevo o escribe a info@sprjobs.com.');err.hidden=false};if(!url&&f.id==='cf')return mail(err);if(!url)return bad();
+ const q=new URLSearchParams();[...f.elements].forEach(i=>{if(!i.name||i.name==='website'||(i.type==='radio'&&!i.checked))return;q.set(i.name,i.type==='checkbox'?String(i.checked):i.type==='tel'?digits(i.value):i.value.trim())});q.set('language',L);
+ // Mismo método que ya usa el workflow "Web Apply": GET sin respuesta legible.
+ const b=f.querySelector('[type=submit]');b.disabled=true;fetch(url+'?'+q,{method:'GET',mode:'no-cors'}).then(ok,()=>{b.disabled=false;bad()})};
+
+const wf=$('wf'),st=[...wf.querySelectorAll('.st')],bar=[...wf.querySelectorAll('.bar li')],go=wf.querySelector('.go'),back=wf.querySelector('.back');let n=0;
+const step=k=>{n=k;st.forEach((s,i)=>s.hidden=i!==n);bar.forEach((b,i)=>b.classList.toggle('on',i<=n));back.hidden=!n;go.textContent=t(n<2?'Continuar':'Enviar mi postulación');wf.querySelector('.err').hidden=true};
+const C={persona:'SPR GROUP LLC puede llamarme a este número por trabajo, con una persona del equipo. Puedo cortarlo cuando quiera.'};
+const chan=()=>wf.elements.channel.value,cbox=$('ctext'),ctext=()=>cbox.textContent=t(C[chan()]);
+wf.querySelectorAll('[name=channel]').forEach(r=>r.addEventListener('change',()=>{ctext();$('w-contact').checked=false}));
+back.addEventListener('click',()=>step(n-1));
+wf.addEventListener('submit',e=>{e.preventDefault();if(!check(st[n],wf.querySelector('.err')))return;if(n<2){step(n+1);st[n].querySelector('input:not([type=hidden]),select').focus({preventScroll:true});const t=wf.getBoundingClientRect().top;if(t<80)scrollBy({top:t-110});return}
+ const c=chan(),w=$('w-time'),l=$('w-lang'),who=$('w-name').value.trim().split(/\s+/)[0];
+ send(wf,cfg.workerHook,()=>t('Listo, {n}. Ya tenemos tus datos.',{n:who}),()=>[t('Una persona del equipo te llama. Horario elegido: {h}. Idioma: {l}.',{h:t(w.value).toLowerCase(),l:L==='en'?t(l.value):l.value.toLowerCase()}),t('Cuando haya un puesto para ti, te contactamos. La empresa decide a quién contrata.')])});
+
+const cf=$('cf'),val=i=>cf.querySelector('#'+i).value.trim(),now=new Date();$('c-date').min=[now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
+function prop(){const k=+val('c-n'),d=val('c-date').split('-').map(Number);$('p-t').textContent=t(val('c-city')?'{p} en {c}':'{p} para tu obra',{p:k>0?t(k===1?'{k} persona':'{k} personas',{k}):t('Personal'),c:val('c-city')});
+ const rows=[['Empresa',val('c-co')||t('Tu empresa')],['Trabajo',val('c-work')||t('A completar')],['Desde',d.length===3?new Date(d[0],d[1]-1,d[2]).toLocaleDateString(L==='en'?'en-US':'es-US',{day:'numeric',month:'long',year:'numeric'}):t('A completar')],['Duración',t(val('c-dur'))],['Modalidad',t(val('c-plan'))],['Precio',t('Te lo enviamos con la respuesta')]];
+ $('p-d').replaceChildren(...rows.map(([a,b])=>{const r=document.createElement('div'),m=document.createElement('dt'),x=document.createElement('dd');m.textContent=t(a);x.textContent=b;r.append(m,x);return r}))}
+cf.addEventListener('input',prop);cf.addEventListener('submit',e=>{e.preventDefault();if(check(cf,cf.querySelector('.err')))send(cf,cfg.companyHook,()=>t('Recibimos tu pedido'),()=>['Te respondemos al teléfono o al correo que dejaste, con la propuesta y el precio.','Tu pedido queda resumido en esta misma página.'].map(k=>t(k)))});
+step(0);redo.push(()=>{go.textContent=t(n<2?'Continuar':'Enviar mi postulación');ctext();prop();document.querySelectorAll('.err').forEach(e=>e.hidden=true)});
+{let l=(navigator.language||'es').startsWith('es')?'es':'en';try{l=localStorage.getItem('spr-lang')||l}catch{}const x=location.hash.slice(1);lang(ES[x]?'en':H[x]?'es':l)}
+$('lang').addEventListener('click',()=>{const l=L==='en'?'es':'en',x=location.hash.slice(1),k=ES[x]||(H[x]?x:'inicio'),y=scrollY;lang(l);history.replaceState(null,'','#'+(l==='en'?H[k]:k));const v=k==='pedido'?'empresas':k;document.title=t(T[v]);scrollTo({top:y,behavior:'instant'})});
+show();
+}</script>
+</body></html>

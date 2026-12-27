@@ -88,5 +88,16 @@ window.SPR_EN = {
 "Tipos de trabajo que realizas":"Types of work you do",
 "Tipos de trabajo":"Types of work",
 "Pintor, instalador de drywall y aplicador de stucco":"Painter, drywall installer and stucco installer",
-"Contactar a SPR por WhatsApp":"Contact SPR on WhatsApp"
+"Contactar a SPR por WhatsApp":"Contact SPR on WhatsApp",
+"Así se verá tu ficha de trabajador":"Here's what your worker profile will look like",
+"Tu experiencia, oficios, herramientas y disponibilidad en una ficha que ayuda a encontrar trabajos acordes a tu perfil.":"Your experience, trades, tools and availability in one profile that helps match you with suitable jobs.",
+"Esto es lo que recibe tu empresa":"What your company receives",
+"Una propuesta de personal para tu obra, según la cantidad, los oficios y las fechas que necesitas.":"A workforce proposal for your jobsite, based on the headcount, trades and dates you need.",
+"Tu propuesta de SPR":"Your SPR proposal",
+"Equipo calificado para los oficios solicitados":"Qualified crew for the requested trades",
+"Alcance":"Scope",
+"Cantidad, tarea, ubicación y fecha de inicio":"Headcount, task, location and start date",
+"Cotización y condiciones antes de aceptar":"Quote and terms before you accept",
+"Coordinación":"Coordination",
+"SPR organiza el equipo y el pago a los trabajadores":"SPR coordinates the crew and worker payments"
 };

@@ -31,7 +31,7 @@ a{color:var(--ink-3)}
 .topbar{background:var(--ink);color:#c8d4dc;font-size:13px}
 .topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:7px;padding-bottom:7px}
 .topbar a{color:#e8eef2;text-decoration:none}
-.site-header{background:var(--paper);border-bottom:3px solid var(--ink);position:sticky;top:0;z-index:50}
+.site-header{background:var(--paper);border-bottom:3px solid var(--ink);position:-webkit-sticky;position:sticky;top:0;z-index:50}
 .site-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;padding-top:14px;padding-bottom:14px}
 .logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
 .logo-mark{background:var(--ink);color:#fff;font-family:var(--font-head);font-weight:800;font-size:20px;letter-spacing:.06em;padding:8px 10px;border-radius:var(--radius)}
